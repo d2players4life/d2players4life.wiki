@@ -1,0 +1,1 @@
+Join Now: [D2 Players 4 Life](https://www.bungie.net/en/ClanV2/Index?groupId=4225718)
